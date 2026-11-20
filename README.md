@@ -1,64 +1,49 @@
-<h1 align="center">Tanmay Itape</h1>
+# Tanmay Itape
 
-<p align="center">
-  <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2600&pause=700&center=true&vCenter=true&width=760&lines=Data+Analyst+%7C+BI+%7C+Applied+Machine+Learning;I+build+decision-ready+analytics+that+leaders+can+trust;Validation-first+SQL+%7C+Clear+insights+%7C+Measurable+impact" alt="Typing SVG" />
-  </a>
-</p>
+Data analyst in London. MSc Data Science (Kingston University). I build reporting on SQL and Power BI: load the
+data, check it, model it, and turn it into something a manager can act on.
 
-<p align="center">
-  London, United Kingdom ·
-  <a href="https://www.linkedin.com/in/tanmayitape/">LinkedIn</a> ·
-  <a href="mailto:tanmayitape.uk@gmail.com">Email</a>
-</p>
+[LinkedIn](https://www.linkedin.com/in/tanmayitape/) · [Email](mailto:tanmayitape.uk@gmail.com)
 
----
+## Projects
 
-## The value I bring
-I help teams make **better decisions under uncertainty** by turning messy data into **trusted insight**.
+### [Fresh Food Availability Reporting](https://github.com/tanmayitape/fresh-food-availability-reporting)
+**SQL Server (T-SQL) · Python · Power BI (DAX) · Excel VBA**
 
-What you can expect from my work:
-- **Fewer bad decisions** through validation-driven analysis (I check assumptions, not vibes)
-- **Faster reporting** via repeatable workflows (less manual work, fewer errors)
-- **Clear communication** for non-technical stakeholders (so insights actually get used)
+Weekly availability reporting for a fresh grocery chain. 4.5 million store-product-day records loaded into a
+SQL Server star schema, 9 logged data quality checks, a three-page Power BI report (overview, category RAG
+matrix, store drill-down) and an Excel MI pack. Overall availability was 80.1% over 90 days, with weekends
+(78.8%) below weekdays (80.7%).
 
----
+![Power BI overview page](https://raw.githubusercontent.com/tanmayitape/fresh-food-availability-reporting/HEAD/powerbi/screenshots/01-overview.png)
 
-## Flagship Project
-<p align="center">
-  <a href="https://github.com/tanmayitape/f1-race-winner-prediction">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=tanmayitape&repo=f1-race-winner-prediction&show_owner=true" />
-  </a>
-</p>
+### [Predicting F1 Race Winners](https://github.com/tanmayitape/f1-race-winner-prediction) (MSc dissertation)
+**Python · scikit-learn · XGBoost**
 
-**Predicting Formula 1 Race Winners Using Pre-Race Machine Learning (2017–2024)**  
-Time-aware modelling (2017–2022 → 2023–2024) on a highly imbalanced “one winner per race” setup. Compared Logistic Regression, Random Forest, and XGBoost.  
-**Outcome:** XGBoost delivered the strongest winner-class balance (Precision/Recall/F1) with better-calibrated probabilities, showing F1 is predictable in structure, not fully in execution.
+Predicted race winners from pre-race data across 8 seasons (3,379 driver-race records), training on
+2017–2022 and testing on 2023–2024. XGBoost raised the F1 score on race winners from 0.35 to 0.52, with grid
+position the strongest predictor.
 
----
+### [Montgomery County Crime Analysis](https://github.com/tanmayitape/crime-pattern-analysis-montgomery-county)
+**Python · pandas · Matplotlib · Seaborn**
 
-## Applied Analytics Projects
-<p align="center">
-  <a href="https://github.com/tanmayitape/workforce-attrition-analytics">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=tanmayitape&repo=workforce-attrition-analytics&show_owner=true" />
-  </a>
-  <a href="https://github.com/tanmayitape/crime-pattern-analysis-montgomery-county">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=tanmayitape&repo=crime-pattern-analysis-montgomery-county&show_owner=true" />
-  </a>
-</p>
+Prepared 300,000+ police incident records (2018–2022), imputing 49,000+ missing timestamps. The top 10
+offence types made up about 51% of incidents, with a clear summer peak.
 
-**Workforce Attrition Analytics**  
-Identified attrition drivers and retention risk patterns with interpretable EDA and decision-focused insights.
+### [Workforce Attrition Analytics](https://github.com/tanmayitape/workforce-attrition-analytics)
+**Python · pandas · Matplotlib · Seaborn**
 
-**Crime Pattern Analysis (Montgomery County)**  
-Large-scale analysis of public safety incidents with strong data cleaning, validation, and visual storytelling.
+Exploratory analysis of employee records by role, department, tenure and pay to find where attrition risk
+is highest.
 
----
+### [Trade Settlement Manager](https://github.com/tanmayitape/trade-settlement-manager)
+**Python · SQL Server · C#**
 
-## Skills that translate directly to business outcomes
-- **SQL:** joins, CTEs, window functions, reconciliation checks, metric definitions  
-- **Python:** pandas/numpy for analysis, reproducible notebooks, model evaluation  
-- **BI:** Power BI (DAX, Power Query), stakeholder-ready KPI reporting  
-- **ML:** imbalanced classification, time-aware validation, probability calibration  
-- **Ways of working:** documentation, assumptions, sanity checks, clarity under pressure
+FX settlement simulator: daily FX rates from the Alpha Vantage API loaded into SQL Server as simulated
+trades, with a C# Windows Forms app that settles or fails them by rule.
 
+## Skills
+
+- **BI and reporting:** Power BI (DAX, Power Query, data modelling, Power BI Service), Excel (XLOOKUP, SUMIFS, PivotTables, Power Pivot), Tableau (basic)
+- **Data:** SQL (Oracle, Microsoft SQL Server), star schema modelling, data validation and data quality checks
+- **Programming:** Python (pandas, scikit-learn, XGBoost), C#, Git
