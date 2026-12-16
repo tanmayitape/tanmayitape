@@ -59,14 +59,14 @@ trades, with a C# Windows Forms app that settles or fails them by rule.
 enforced by primary, foreign, unique and check constraints, and 6 multi-table queries such as tracking a
 booking from customer to vessel.
 
-### [GBP/USD Exchange Rate Forecasting](https://github.com/tanmayitape/gbpusd-exchange-rate-forecasting) (group project)
+### [GBP/USD Exchange Rate Forecasting](https://github.com/tanmayitape/gbpusd-exchange-rate-forecasting)
 **Python · TensorFlow / Keras · scikit-learn**
 
 Feedforward, LSTM, GRU and dense networks tested on 1,200 daily GBP/USD prices against a tomorrow-equals-today
 benchmark. None beat it: the best model (GRU) erred by 45.6 pips against 39.7 for the benchmark. The rerun
 also fixed data leakage in the original pipeline.
 
-### [Hospital Patient Outcomes Analysis](https://github.com/tanmayitape/hospital-patient-outcomes-analysis) (group project)
+### [Hospital Patient Outcomes Analysis](https://github.com/tanmayitape/hospital-patient-outcomes-analysis)
 **Python · pandas · Matplotlib · Seaborn**
 
 Cleaned 9,105 patient records with gaps in 33 of 48 columns using a documented imputation plan. Sepsis
